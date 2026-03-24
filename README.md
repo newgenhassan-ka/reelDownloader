@@ -1,8 +1,8 @@
-# 🎬 ReelGrab - Social Media Video Downloader
+# 🎬 ReelDownloader - Social Media Video Downloader
 
 A modern, full-stack web application for downloading videos from TikTok, Instagram, and Facebook. Built with React, Tailwind CSS, and Supabase backend.
 
-![ReelGrab](https://img.shields.io/badge/version-1.0.0-green.svg)
+![ReelDownloader](https://img.shields.io/badge/version-1.0.0-green.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 ---
